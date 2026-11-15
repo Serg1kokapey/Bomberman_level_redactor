@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 808e3b10d1040064dbab85c882f78dd0
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - floorPrefab: {instanceID: 0}
+  - floorMaterialA: {instanceID: 0}
+  - floorMaterialB: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
