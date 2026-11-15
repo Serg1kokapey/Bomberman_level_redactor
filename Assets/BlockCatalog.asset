@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0334fa0be9266fd47a3dddd60921c76d, type: 3}
+  m_Name: BlockCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::BlockCatalog
+  entries:
+  - id: grass
+    material: {fileID: 2100000, guid: b19659e8729b07f4899e5405d26b9981, type: 2}
+  - id: dirt
+    material: {fileID: 2100000, guid: 29c26bedb10fc7748ade3a1517593b73, type: 2}
+  - id: brick_wall
+    material: {fileID: 2100000, guid: d917ef0d992c24849b5ba7ceb2270b7c, type: 2}
+  - id: box
+    material: {fileID: 2100000, guid: 6e986180b99f5ba49b2b49415a17db85, type: 2}
+  - id: brick_fragile
+    material: {fileID: 2100000, guid: 1ca7c3603cff5844682338f9ccf23e56, type: 2}
+  - id: sandstone
+    material: {fileID: 2100000, guid: c7fa07222974076429432234d6d828dd, type: 2}
