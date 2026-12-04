@@ -1,0 +1,15 @@
+Music used in the game (royalty-free / no-copyright tracks)
+
+Main menu
+  Warriyo - Mortals (feat. Laura Brehm) [NCS Release]
+  Music provided by NoCopyrightSounds (NCS) — https://ncs.io
+
+Level editor
+  Lobo Loco - Car Nights - Jazzy Bossa (ID 2526)
+
+Gameplay (played in turns)
+  REDCVT - Broken Leg
+  CSC Funk Band - Bad Banana Bread
+
+Please keep the artist credits when publishing or presenting the game
+(e.g. in the coursework report and in the game's credits).
