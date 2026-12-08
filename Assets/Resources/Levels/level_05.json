@@ -1,0 +1,34 @@
+{
+  "name": "Haunted Crypt",
+  "floor": ["stone_tiles", "dirt"],
+  "timeLimit": 200,
+  "legend": [
+    {"symbol": "#", "type": "Wall", "material": "dark_brick"},
+    {"symbol": "D", "type": "Wall", "material": "dark_brick"},
+    {"symbol": "O", "type": "Wall", "material": "mossy_stone"},
+    {"symbol": "Q", "type": "Breakable", "material": "cracked_stone"},
+    {"symbol": "B", "type": "Breakable", "material": "box"},
+    {"symbol": "X", "type": "Exit", "material": "box"},
+    {"symbol": "P", "type": "Spawn"},
+    {"symbol": "E", "type": "Enemy", "enemy": "wander"},
+    {"symbol": "C", "type": "Enemy", "enemy": "chaser"},
+    {"symbol": "Z", "type": "Enemy", "enemy": "spiky"}
+  ],
+  "rows": [
+    "###############",
+    "#P......Q.QQ..#",
+    "#.OODQO.DOO.D.#",
+    "#.....QQB..Q..#",
+    "#BD.O.D.OQD.OQ#",
+    "#BBB..QB..B.XB#",
+    "#BO.D.OOD.OODQ#",
+    "#.B.BQQ..BQ.QB#",
+    "#BDQOQDQOQDQO.#",
+    "#.....QB..CB.Q#",
+    "#QO.DQOBDQOODE#",
+    "#.....B..B.ZQQ#",
+    "#.D.OBDCOQDBOB#",
+    "#.BB.Q..BE..QQ#",
+    "###############"
+  ]
+}

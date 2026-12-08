@@ -1,0 +1,32 @@
+{
+  "name": "Desert Ruins",
+  "floor": ["sand", "stone_tiles"],
+  "timeLimit": 220,
+  "legend": [
+    {"symbol": "#", "type": "Wall", "material": "stone_block"},
+    {"symbol": "S", "type": "Wall", "material": "sandstone"},
+    {"symbol": "R", "type": "Wall", "material": "stone_block"},
+    {"symbol": "H", "type": "Breakable", "material": "hay_bale"},
+    {"symbol": "Q", "type": "Breakable", "material": "cracked_stone"},
+    {"symbol": "X", "type": "Exit", "material": "hay_bale"},
+    {"symbol": "P", "type": "Spawn"},
+    {"symbol": "E", "type": "Enemy", "enemy": "wander"},
+    {"symbol": "C", "type": "Enemy", "enemy": "chaser"},
+    {"symbol": "Z", "type": "Enemy", "enemy": "spiky"}
+  ],
+  "rows": [
+    "###################",
+    "#P..Q..QH...Q.Q.QH#",
+    "#.SQS.SQS.S.SHSHSQ#",
+    "#...H.RRR.RRRH...X#",
+    "#.S.SHQH..QHH.S.SQ#",
+    "#..QH........C.Q..#",
+    "#.SHSH...QHQHQSQS.#",
+    "#.HH.H.HHH.H....QH#",
+    "#.SQS....H..HHS.SQ#",
+    "#..QH.RRR.RRRE.Z.C#",
+    "#HS.SQS.SHS.S.S.SE#",
+    "#..H.H.Q.H.QQ.Q.HQ#",
+    "###################"
+  ]
+}

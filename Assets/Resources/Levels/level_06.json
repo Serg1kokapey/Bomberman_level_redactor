@@ -1,0 +1,34 @@
+{
+  "name": "Big Workshop",
+  "floor": ["wood_planks", "stone_tiles"],
+  "timeLimit": 280,
+  "legend": [
+    {"symbol": "#", "type": "Wall", "material": "stone_block"},
+    {"symbol": "T", "type": "Wall", "material": "metal_plate"},
+    {"symbol": "K", "type": "Breakable", "material": "metal_crate"},
+    {"symbol": "B", "type": "Breakable", "material": "box"},
+    {"symbol": "G", "type": "Breakable", "material": "gift_box"},
+    {"symbol": "X", "type": "Exit", "material": "box"},
+    {"symbol": "P", "type": "Spawn"},
+    {"symbol": "E", "type": "Enemy", "enemy": "wander"},
+    {"symbol": "C", "type": "Enemy", "enemy": "chaser"},
+    {"symbol": "Z", "type": "Enemy", "enemy": "spiky"}
+  ],
+  "rows": [
+    "#####################",
+    "#P..GKGBKKKGG.K..G.B#",
+    "#.T.T.TKT.T.T.T.T.T.#",
+    "#.GK.KKB..BBBK..KBK.#",
+    "#.TBT.TGTBTKTGT.TGT.#",
+    "#.KGG.K.....K.G..B.G#",
+    "#GTKTBTBT.TKT.TGT.TB#",
+    "#.GG.G....KG.BBGKB.B#",
+    "#KTGT.TGT.TGT.TKTET.#",
+    "#..K..GB.G.K.KGBB..Z#",
+    "#BTGT.TKTGT.TKTXTETG#",
+    "#BBGBGKKB.CKK...KK..#",
+    "#KTGTGT.T.TCTBTBTZT.#",
+    "#K.B..G.B..G..BKBG.E#",
+    "#####################"
+  ]
+}

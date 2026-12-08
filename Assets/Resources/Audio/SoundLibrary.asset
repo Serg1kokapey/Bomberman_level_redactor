@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ca4d872c4d03c4469b5d02819680b66, type: 3}
+  m_Name: SoundLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::SoundLibrary
+  sceneMusic:
+  - scene: MainMenu
+    tracks:
+    - clip: {fileID: 8300000, guid: 1993f205c7993b44ca7410f745dd2901, type: 3}
+      volume: 0.38732976
+  - scene: LevelEditor
+    tracks:
+    - clip: {fileID: 8300000, guid: 62522b864ce642f408d8f77e6f88b136, type: 3}
+      volume: 0.98745865
+  - scene: Game
+    tracks:
+    - clip: {fileID: 8300000, guid: 75e817d8ba122444e8fbfc2a1af46aac, type: 3}
+      volume: 0.39564142
+    - clip: {fileID: 8300000, guid: 921074ffe990a8d469ea67d22427e27b, type: 3}
+      volume: 1
+  music: {fileID: 8300000, guid: 5c6c4ccbc41ad584ca8fc7887515a480, type: 3}
+  musicVolume: 0.9
+  effects:
+  - id: 0
+    clip: {fileID: 8300000, guid: 1e1012450aca0c347bfe0e5b6a761724, type: 3}
+    volume: 0.5
+  - id: 1
+    clip: {fileID: 8300000, guid: 954c555d73d367442a6afccaeba758e4, type: 3}
+    volume: 0.7
+  - id: 2
+    clip: {fileID: 8300000, guid: 468fb86ca2c4f3b47b02900f163df877, type: 3}
+    volume: 1
+  - id: 3
+    clip: {fileID: 8300000, guid: 309cb883693b27f4d9b6f5ea6df35543, type: 3}
+    volume: 0.7
+  - id: 4
+    clip: {fileID: 8300000, guid: 00eed00d7076c16478cbdc992ce2b03e, type: 3}
+    volume: 0.8
+  - id: 5
+    clip: {fileID: 8300000, guid: 8e1952bfbef74ff4b97ef543b4bde73a, type: 3}
+    volume: 0.9
+  - id: 6
+    clip: {fileID: 8300000, guid: fc95fb4b411d8ba4e8604f37fb9c9714, type: 3}
+    volume: 0.9
+  - id: 7
+    clip: {fileID: 8300000, guid: 4a6cde7760336bb49a9d31654912c03b, type: 3}
+    volume: 0.9

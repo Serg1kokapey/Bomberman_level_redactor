@@ -1,0 +1,32 @@
+{
+  "name": "Frozen Fortress",
+  "floor": ["snow", "stone_tiles"],
+  "timeLimit": 200,
+  "legend": [
+    {"symbol": "#", "type": "Wall", "material": "metal_plate"},
+    {"symbol": "I", "type": "Wall", "material": "ice_block"},
+    {"symbol": "M", "type": "Wall", "material": "stone_block"},
+    {"symbol": "G", "type": "Breakable", "material": "gift_box"},
+    {"symbol": "K", "type": "Breakable", "material": "metal_crate"},
+    {"symbol": "X", "type": "Exit", "material": "metal_crate"},
+    {"symbol": "P", "type": "Spawn"},
+    {"symbol": "E", "type": "Enemy", "enemy": "wander"},
+    {"symbol": "C", "type": "Enemy", "enemy": "chaser"},
+    {"symbol": "Z", "type": "Enemy", "enemy": "spiky"}
+  ],
+  "rows": [
+    "#################",
+    "#P..G.GGGG.KG.G.#",
+    "#.M.IGMKI.MGIGM.#",
+    "#..GKK.K.GKK.K..#",
+    "#.I.MGI.M.I.MGIK#",
+    "#.KK..KKG.G..CG.#",
+    "#.MKI.MKI.MGI.MK#",
+    "#..KGKGG........#",
+    "#KIGM.IKMKIKM.I.#",
+    "#..G.GKKG.GKGXGE#",
+    "#GMKIKMGIGM.IZM.#",
+    "#K.GK..EK.GZGG.K#",
+    "#################"
+  ]
+}

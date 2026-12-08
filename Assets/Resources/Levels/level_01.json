@@ -1,0 +1,30 @@
+{
+  "name": "Level 1",
+  "floor": ["grass", "dirt"],
+  "timeLimit": 180,
+  "legend": [
+    {"symbol": "#", "type": "Wall", "material": "brick_wall"},
+    {"symbol": "S", "type": "Wall", "material": "sandstone"},
+    {"symbol": "B", "type": "Breakable", "material": "box"},
+    {"symbol": "F", "type": "Breakable", "material": "brick_fragile"},
+    {"symbol": "P", "type": "Spawn"},
+    {"symbol": "E", "type": "Enemy", "enemy": "wander"},
+    {"symbol": "C", "type": "Enemy", "enemy": "chaser"},
+    {"symbol": "Z", "type": "Enemy", "enemy": "spiky"}
+  ],
+  "rows": [
+    "###############",
+    "#P..BFB.BFB..C#",
+    "#.S.S.SBS.S.S.#",
+    "#B..B..E..B..B#",
+    "#.SBS.SFS.SBS.#",
+    "#BF..B...B..FB#",
+    "#BS.S.SZS.S.SB#",
+    "#BF..B...B..FB#",
+    "#.SBS.SFS.SBS.#",
+    "#B..B..E..B..B#",
+    "#.S.S.SBS.S.S.#",
+    "#P..BFB.BFB...#",
+    "###############"
+  ]
+}
