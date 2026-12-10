@@ -270,6 +270,6 @@ public class EditorLevel
     {
         foreach (char c in SymbolPool)
             if (!used.Contains(c)) return c;
-        throw new InvalidOperationException("Забагато різних типів клітинок для легенди рівня.");
+        throw new InvalidOperationException("Too many different cell types for the level legend.");
     }
 }

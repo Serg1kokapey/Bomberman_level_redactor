@@ -86,13 +86,13 @@ public class LevelEditorController : MonoBehaviour
     public void Undo()
     {
         EndStroke();
-        if (!History.Undo()) ui.ShowToast("Історія порожня");
+        if (!History.Undo()) ui.ShowToast("Nothing to undo");
     }
 
     public void Redo()
     {
         EndStroke();
-        if (!History.Redo()) ui.ShowToast("Історія порожня");
+        if (!History.Redo()) ui.ShowToast("Nothing to redo");
     }
 
     public void ApplySize(int width, int height)
@@ -132,7 +132,7 @@ public class LevelEditorController : MonoBehaviour
     {
         LevelData data;
         try { data = LevelPreview.Parse(entry.ReadJson(), out error); }
-        catch (System.Exception e) { error = "Не вдалося прочитати файл: " + e.Message; return false; }
+        catch (System.Exception e) { error = "Could not read the file: " + e.Message; return false; }
         if (data == null) return false;
         Replace(EditorLevel.FromLevelData(data, entry.Name), entry.IsBuiltIn ? null : entry.Name);
         return true;

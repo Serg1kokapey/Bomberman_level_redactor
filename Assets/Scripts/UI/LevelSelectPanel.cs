@@ -92,7 +92,7 @@ public class LevelSelectPanel : MonoBehaviour
         }
         catch (Exception ex)
         {
-            error = "Не вдалося прочитати файл.";
+            error = "Could not read the file.";
             Debug.LogWarning($"LevelSelect: не вдалося прочитати {entry.Name}: {ex.Message}");
         }
 
@@ -143,7 +143,7 @@ public class LevelSelectPanel : MonoBehaviour
         preview.texture = null;
         preview.color = new Color(0f, 0f, 0f, 0.3f);
         previewTitle.text = name;
-        previewInfo.text = "Цей рівень не можна зіграти.\n" + (reason ?? "Файл рівня пошкоджений.");
+        previewInfo.text = "This level can't be played.\n" + (reason ?? "The level file is damaged.");
         playButton.interactable = false;
     }
 

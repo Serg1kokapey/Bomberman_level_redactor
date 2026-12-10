@@ -87,18 +87,18 @@ public class LevelData
     public string Validate()
     {
         if (rows == null || rows.Length == 0 || string.IsNullOrEmpty(rows[0]))
-            return "Немає \"rows\" або вони порожні.";
+            return "The \"rows\" are missing or empty.";
 
         for (int i = 0; i < rows.Length; i++)
         {
-            if (rows[i] == null) return $"Рядок {i} порожній.";
+            if (rows[i] == null) return $"Row {i} is empty.";
             if (rows[i].Length != rows[0].Length)
-                return $"Рядок {i} має довжину {rows[i].Length}, а перший — {rows[0].Length}.";
+                return $"Row {i} has length {rows[i].Length}, but the first row has {rows[0].Length}.";
         }
 
         if (Width < EditorLevel.MinSize || Height < EditorLevel.MinSize ||
             Width > EditorLevel.MaxSize || Height > EditorLevel.MaxSize)
-            return $"Розмір мапи {Width}×{Height} поза межами {EditorLevel.MinSize}–{EditorLevel.MaxSize}.";
+            return $"Map size {Width}×{Height} is outside the allowed {EditorLevel.MinSize}–{EditorLevel.MaxSize}.";
 
         return null;
     }

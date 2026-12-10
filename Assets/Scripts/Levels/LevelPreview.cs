@@ -29,12 +29,12 @@ public static class LevelPreview
         try
         {
             LevelData data = string.IsNullOrWhiteSpace(json) ? null : JsonUtility.FromJson<LevelData>(json);
-            error = data == null ? "Файл порожній." : data.Validate();
+            error = data == null ? "The file is empty." : data.Validate();
             return error == null ? data : null;
         }
         catch (System.Exception e)
         {
-            error = "Некоректний JSON: " + e.Message;
+            error = "Invalid JSON: " + e.Message;
             return null;
         }
     }

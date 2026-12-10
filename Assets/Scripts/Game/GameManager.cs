@@ -125,7 +125,7 @@ public class GameManager : MonoBehaviour
         TimeLeft = Mathf.Max(0f, TimeLeft - Time.deltaTime);
         if (TimeLeft <= 0f)
         {
-            Lose("Час вийшов");
+            Lose("Time is up");
             return;
         }
 
@@ -165,15 +165,15 @@ public class GameManager : MonoBehaviour
         AudioManager.StopMusic(0.08f);   // музика обривається одразу, ще до наїзду камери
 
         if (deathCinematic != null && player != null)
-            deathCinematic.Play(player.transform, () => Lose("Гравець загинув"));
+            deathCinematic.Play(player.transform, () => Lose("You were killed"));
         else
-            Lose("Гравець загинув");
+            Lose("You were killed");
     }
 
     public void Win()
     {
         if (CurrentState != State.Playing) return;
-        End(State.Won, "Усі вороги знищені, вихід знайдено");
+        End(State.Won, "All monsters destroyed, exit found");
     }
 
     void End(State state, string reason)

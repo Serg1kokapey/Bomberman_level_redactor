@@ -288,7 +288,7 @@ public class LevelEditorUI : MonoBehaviour
             return;
         }
         if (w < EditorLevel.MinSize || h < EditorLevel.MinSize || w > EditorLevel.MaxSize || h > EditorLevel.MaxSize)
-            ShowToast($"Розмір поля — від {EditorLevel.MinSize} до {EditorLevel.MaxSize} клітинок");
+            ShowToast($"Map size must be from {EditorLevel.MinSize} to {EditorLevel.MaxSize} cells");
         editor.ApplySize(w, h);
         RefreshFields();
     }
@@ -311,7 +311,7 @@ public class LevelEditorUI : MonoBehaviour
             proceed();
             return;
         }
-        dialog.Show("UNSAVED CHANGES", "Незбережені зміни буде втрачено. Продовжити?",
+        dialog.Show("UNSAVED CHANGES", "Unsaved changes will be lost. Continue?",
             new Choice("CONTINUE", proceed),
             new Choice("CANCEL", (Action)null));
     }
@@ -321,7 +321,7 @@ public class LevelEditorUI : MonoBehaviour
     void BeginLoad() => ConfirmDiscard(() => loadDialog.Show(entry =>
     {
         if (!editor.OpenLevel(entry, out string error))
-            dialog.Show("CANNOT OPEN", $"Файл «{entry.Name}» не вдалося відкрити:\n\n{error}", new Choice("OK", (Action)null));
+            dialog.Show("CANNOT OPEN", $"Could not open \"{entry.Name}\":\n\n{error}", new Choice("OK", (Action)null));
     }));
 
     void BeginBackToMenu() => ConfirmDiscard(editor.BackToMenu);
@@ -329,7 +329,7 @@ public class LevelEditorUI : MonoBehaviour
     public void BeginTestPlay()
     {
         if (!editor.TestPlay())
-            dialog.Show("CANNOT START TEST", "Неможливо запустити тест: на рівні немає точки спавну гравця.", new Choice("OK", (Action)null));
+            dialog.Show("CANNOT START TEST", "Can't start the test: there is no player spawn point.", new Choice("OK", (Action)null));
     }
 
     /// <summary>Зберегти: спершу валідація (BFS), потім назва файлу, потім захист від перезапису.</summary>
@@ -338,13 +338,13 @@ public class LevelEditorUI : MonoBehaviour
         LevelValidator.Result result = LevelValidator.Validate(editor.Level);
         if (!result.IsValid)
         {
-            dialog.Show("CANNOT SAVE", "Рівень неможливо пройти, тому його не збережено:\n\n" + result.Message,
+            dialog.Show("CANNOT SAVE", "The level can't be completed, so it was not saved:\n\n" + result.Message,
                 new Choice("OK", (Action)null));
             return;
         }
 
         string suggested = EditorSession.FileName ?? LevelFiles.SanitizeName(editor.Level.Name);
-        dialog.ShowInput("SAVE LEVEL", "Назва файлу (у теці UserLevels):", suggested,
+        dialog.ShowInput("SAVE LEVEL", "File name (in the UserLevels folder):", suggested,
             new Choice("SAVE", name => SaveNamed(name)),
             new Choice("CANCEL", (Action)null));
     }
@@ -356,7 +356,7 @@ public class LevelEditorUI : MonoBehaviour
         if (LevelFiles.Exists(name) && !isSameFile)
         {
             string unique = LevelFiles.MakeUnique(name);
-            dialog.Show("FILE EXISTS", $"Рівень «{name}» уже існує. Перезаписати його чи зберегти як «{unique}»?",
+            dialog.Show("FILE EXISTS", $"Level \"{name}\" already exists. Overwrite it or save as \"{unique}\"?",
                 new Choice("OVERWRITE", () => DoSave(name)),
                 new Choice("ADD SUFFIX", () => DoSave(unique)),
                 new Choice("CANCEL", (Action)null));
@@ -371,11 +371,11 @@ public class LevelEditorUI : MonoBehaviour
         {
             editor.SaveAs(name);
             RefreshFields();
-            ShowToast("Рівень успішно збережено");
+            ShowToast("Level saved successfully");
         }
         catch (Exception e)
         {
-            dialog.Show("SAVE FAILED", "Не вдалося записати файл:\n" + e.Message, new Choice("OK", (Action)null));
+            dialog.Show("SAVE FAILED", "Could not write the file:\n" + e.Message, new Choice("OK", (Action)null));
         }
     }
 
@@ -391,9 +391,9 @@ public class LevelEditorUI : MonoBehaviour
         RefreshFloorOptions();
         RefreshFields();
         editor.view.RebuildAll();
-        ShowToast($"Блоки оновлено: стін {BlockLibrary.Get(BlockCategory.Wall).Count}, " +
-                  $"зламних {BlockLibrary.Get(BlockCategory.Breakable).Count}, " +
-                  $"підлоги {BlockLibrary.Get(BlockCategory.Floor).Count}");
+        ShowToast($"Blocks refreshed: walls {BlockLibrary.Get(BlockCategory.Wall).Count}, " +
+                  $"breakable {BlockLibrary.Get(BlockCategory.Breakable).Count}, " +
+                  $"floors {BlockLibrary.Get(BlockCategory.Floor).Count}");
     }
 
     void OpenBlocksFolder()

@@ -1520,7 +1520,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u0422\u0443\u0442 \u0437'\u044F\u0432\u043B\u044F\u0442\u044C\u0441\u044F \u0440\u0456\u0432\u043D\u0456, \u0437\u0431\u0435\u0440\u0435\u0436\u0435\u043D\u0456 \u0432 \u0440\u0435\u0434\u0430\u043A\u0442\u043E\u0440\u0456 (\u0442\u0435\u043A\u0430 UserLevels)."
+  m_text: Levels you save in the editor will appear here (UserLevels folder).
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 3e63e35ff4b530f41852e9314e23730c, type: 2}
   m_sharedMaterial: {fileID: 3004751488420331008, guid: 3e63e35ff4b530f41852e9314e23730c, type: 2}
@@ -4541,7 +4541,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42eb9c1a4801dcc47801cc59966ae24b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RetroFilter
+  pixelSize: 2
   resolution: 270
+  maxResolution: 720
   colorLevels: 32
   dither: 0.85
   vertexSnap: 220

@@ -71,9 +71,9 @@ public class LoadLevelDialog : MonoBehaviour
         LevelData data = null;
         string error = null;
         try { data = LevelPreview.Parse(entry.ReadJson(), out error); }
-        catch (Exception ex) { error = "Не вдалося прочитати файл."; Debug.LogWarning($"LoadLevelDialog: {entry.Name}: {ex.Message}"); }
+        catch (Exception ex) { error = "Could not read the file."; Debug.LogWarning($"LoadLevelDialog: {entry.Name}: {ex.Message}"); }
 
-        if (data == null) ShowPreview(null, "Не можна відкрити: " + (error ?? "файл пошкоджений."));
+        if (data == null) ShowPreview(null, "Can't open: " + (error ?? "the file is damaged."));
         else ShowPreview(data, $"{data.Width} × {data.Height}");
     }
 
