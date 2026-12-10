@@ -1,0 +1,85 @@
+{
+    "name": "the escapists",
+    "floor": [
+        "snow",
+        "sand"
+    ],
+    "timeLimit": 180,
+    "legend": [
+        {
+            "symbol": "#",
+            "type": "Wall",
+            "material": "brick_wall",
+            "enemy": ""
+        },
+        {
+            "symbol": "W",
+            "type": "Wall",
+            "material": "metal_plate",
+            "enemy": ""
+        },
+        {
+            "symbol": "B",
+            "type": "Breakable",
+            "material": "box",
+            "enemy": ""
+        },
+        {
+            "symbol": "C",
+            "type": "Enemy",
+            "material": "",
+            "enemy": "chaser"
+        },
+        {
+            "symbol": "E",
+            "type": "Enemy",
+            "material": "",
+            "enemy": "wander"
+        },
+        {
+            "symbol": "X",
+            "type": "Exit",
+            "material": "box",
+            "enemy": ""
+        },
+        {
+            "symbol": "S",
+            "type": "Breakable",
+            "material": "metal_crate",
+            "enemy": ""
+        },
+        {
+            "symbol": "K",
+            "type": "Wall",
+            "material": "dark_brick",
+            "enemy": ""
+        },
+        {
+            "symbol": "F",
+            "type": "Breakable",
+            "material": "gift_box",
+            "enemy": ""
+        },
+        {
+            "symbol": "P",
+            "type": "Spawn",
+            "material": "",
+            "enemy": ""
+        }
+    ],
+    "rows": [
+        "#WWWWWWWWWWWWWW",
+        "#WBCWEEWCXCWBEW",
+        "#W..W..WC..W..W",
+        "#WSWWWSWWSWWSWW",
+        "#.............#",
+        "#WSWWWSWWWSWW.#",
+        "#W.EEW..EW.CW.#",
+        "#WBEEW.BCW.BW.#",
+        "#WWWWWWWWWWWW.#",
+        "KFFF..KKKKKKK.#",
+        "KF.P..B.....B.#",
+        "K.....KKKKKKK.#",
+        "KKKKKKK########"
+    ]
+}
