@@ -117,3 +117,6 @@ InitTestScene*.unity*
 /[Uu]ser[Ll]evels/
 /[Uu]ser[Bb]locks/
 /[Gg]eneratedAssets/
+
+# SonarQube scanner
+/.sonarqube/
